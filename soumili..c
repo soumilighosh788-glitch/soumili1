@@ -2,22 +2,22 @@
 #include<stdio.h>
 int main()
 {
-	int a[5],i,max;
+	int a[5],i,min;
 	printf("enter array elements;\n");
 	for(i=0;i<5;i++)
 	{
 		scanf("%d",&a[i]);
 	}
-	max=a[0];
+	min=a[0];
 	for(i=1;i<5;i++)
 	{
-		if(a[i]>max)
+		if(a[i]<min)
 		{
-			max=a[i];
+			min=a[i];
 		}
 	
 	}
-	   	printf("largest element is=%d",max);
+	   	printf("smallest element is=%d",min);
 	
 	return 0;
 }
