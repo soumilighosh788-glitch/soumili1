@@ -1,19 +1,36 @@
+// w.a.p to perform linear search
 #include<stdio.h>
 int main()
 {
-	int i,j,k;
-	
-	for(i=5;i>=1;i--)
+	int n,i,key,found=0,arr[50];
+	printf("Enter the size of the array");
+	scanf("%d", &n);
+	printf("enter the element:\n");
+	for(i=0;i<n;i++)
 	{
-		for(k=5;k>i;k--)
-		{
-			printf(" ");
-		}
-		for(j=1;j<=i;j++)
-		{
-			printf("%d",j);
-		}
-		printf("\n");
+		scanf("%d",&arr[i]);
 	}
-	return 0;
+	printf("Enter the key value to search:");
+	scanf("%d, &key");
+	for(i=0;i<n;i++)
+	{
+		if(arr[i]==key)
+		{
+			printf("Elements found at position%d\n",i+1);
+		}
+		found=1;
+		break;
+    } 
+		if(found==0){
+			printf("elemnt not found");
+		}
+	    return 0;
 }
+
+
+
+
+
+
+
+
